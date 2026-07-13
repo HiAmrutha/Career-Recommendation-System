@@ -1,0 +1,28 @@
+# Node
+node_modules/
+
+# Environment files
+.env
+
+# Build folders
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Python virtual environment
+server/ml/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+server/Datasets/
+
+# Uploaded files
+server/uploads/
